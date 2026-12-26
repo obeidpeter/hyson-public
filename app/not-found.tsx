@@ -1,0 +1,1 @@
+export default function Lost(){return <main className="wrap section"><a href="/"><img width="170" src="/brand/hyson-navy.svg" alt="Hyson"/></a><h1>Page not found</h1><a className="pill" href="/">Return home</a></main>}

@@ -1,0 +1,28 @@
+/* Matching camera tools in the ecosystem and on each pillar. */
+.he-controls{display:flex;align-items:center}
+.he-controls{pointer-events:auto;gap:.21rem;background:#062131e8;border:1px solid #92d3e050;border-radius:3rem;padding:.32rem;box-shadow:0 10px 34px #00111c38,inset 0 1px #bbedf409}
+.he-controls i{width:1px;height:1.35rem;background:#a9d4db4d;margin:0 .4rem}
+.he-controls button{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#f3fcff}
+.he-controls .he-percent{min-width:3.6rem;border-radius:1.5em;color:#91f5e2;font-size:.95rem;font-weight:700;font-variant-numeric:tabular-nums}
+.he-controls button:disabled{opacity:.36}
+.he-expand{position:absolute;z-index:4;top:var(--margin);right:var(--margin);min-height:46px;display:flex;align-items:center;gap:.74rem;border:1px solid #b2dfe57d;background:#051f2de0;box-shadow:0 3px 15px #06172242;border-radius:3rem;color:white;padding:.68rem 1.08rem;font-size:.96rem;font-weight:650}
+.he-expand svg{color:#8fe7d9}
+@media(hover:hover){
+ .he-controls button:enabled:hover,.he-expand:hover{background:#defaf5;color:#052232}
+ .he-expand:hover svg{color:inherit}
+}
+@media(max-width:880px){
+ .he-expand{top:1.5rem;min-height:43px}
+}
+@media(max-width:580px){
+ .he-expand{top:1.15rem;font-size:.9rem;gap:.57rem;padding:.57rem .92rem}
+ .he-expand svg{width:16px}
+ .he-controls{gap:0;padding:.2rem}
+ .he-controls button{width:clamp(36px,11vw,44px);height:43px}
+ .he-controls i{margin:0 .25rem}
+ .he-controls .he-percent{min-width:3.15rem;font-size:.88rem}
+}
+@media(max-width:365px){
+ .he-controls i{margin:0 .12rem}
+ .he-expand{padding-inline:.77rem}
+}

@@ -1,0 +1,24 @@
+.hy-chat.chat{width:min(430px,95vw);max-height:calc(100dvh - 2rem)}
+.hy-chat .chatbox{height:min(660px,calc(100dvh - 2rem))}
+.hy-chat .chatlog{overscroll-behavior:contain}
+.hy-chat .chatlog small{line-height:1.5}
+.hy-chat .chatlog .hy-origin{font-weight:700;margin:.6rem 0 .25rem;color:#006561}
+.hy-chat .chatlog p{white-space:pre-line}
+.hy-chat .chatlog .usertext{font-size:.97rem;line-height:1.5}
+.hy-chat .chathead,.hy-chat form{flex:none}
+.hy-chat .chathead .iconbtn:hover{color:var(--orange)}
+.hy-chat form input{font-size:1rem}
+.hy-chat .hy-transfer{display:grid;gap:.65rem;margin-top:1rem}
+.hy-chat .hy-transfer button{min-height:45px;border-radius:8px;line-height:1.4;font-size:.94rem;padding:.75rem .9rem;text-align:left;font-weight:700}
+.hy-chat .hy-transfer .hy-review{display:flex;align-items:center;gap:.55rem;color:#045f59;border:1px solid #669995}
+.hy-chat .hy-review:hover,.hy-chat .hy-review[aria-expanded=true]{background:#e2f1ef}
+.hy-chat .hy-confirm{border-left:3px solid var(--orange);padding-left:1rem}
+.hy-chat .hy-confirm strong{font-size:.97rem}
+.hy-chat .hy-confirm p{font-size:.92rem;line-height:1.6;margin:.55rem 0 .85rem}
+.hy-chat .hy-confirm button{color:white;background:var(--navy)}
+.hy-chat .hy-confirm button:hover{background:#0b4a54}
+.hy-chat .hy-transfer a{font-size:.89rem;color:#005f5d;text-decoration:underline;text-underline-offset:3px;margin:.35rem 0}
+.hy-chat .starters{gap:.5rem}
+.hy-chat .starters button{min-height:44px;line-height:1.45}
+@media(max-width:450px){.hy-chat .chatlog{padding:1.15rem}.hy-chat.chat{margin:auto auto 1rem}.hy-chat .chathead,.hy-chat form{padding:.5rem .75rem .5rem 1rem}}
+@media(max-height:520px){.hy-chat .chathead,.hy-chat form{padding:.2rem .7rem}.hy-chat .chatlog{padding:1rem}}
